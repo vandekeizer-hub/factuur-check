@@ -1,0 +1,12 @@
+{
+  "name": "factuur-check",
+  "version": "1.0.0",
+  "description": "Dagelijkse check: dropship verkooporders zonder factuur",
+  "main": "index.js",
+  "scripts": {
+    "start": "func start"
+  },
+  "dependencies": {
+    "@azure/functions": "^4.0.0"
+  }
+}
